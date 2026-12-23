@@ -111,7 +111,7 @@ Hopefully you find them useful in your coding.
 
 | Project                                                                          | Version | Description                        |
 | -------------------------------------------------------------------------------- |:------- | ---------------------------------- |
-| [Console](https://github.com/mrfearless/libraries/tree/master/Console)           | -       | Win32 Console library by fearless  |
+| [Console](https://github.com/mrfearless/Console-Library)                         | -       | Win32 Console library by fearless  |
 | [Listview](https://github.com/mrfearless/libraries/tree/master/Listview)         | -       | Win32 Listview library by fearless |
 | [RPC](https://github.com/mrfearless/libraries/tree/master/RPC)                   | -       | RPC library by fearless            |
 | [SDL](https://github.com/mrfearless/libraries/tree/master/SDL)                   | 2.x     | DirectMedia library by SDL         |
